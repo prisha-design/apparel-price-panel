@@ -1,41 +1,41 @@
-[18:43:15] == Burberry US (burberry)
-[18:43:15]   panel size 50 (+0 new)
-[18:48:31]   25/50 products
-[18:54:17]   50/50 products
-[18:54:20]   done: 50/50 with price, 1 with origin
-[18:54:20] == J.Crew US (jcrew)
-[18:54:20]   panel size 50 (+0 new)
-[18:59:58]   25/50 products
-[19:05:44]   50/50 products
-[19:05:47]   done: 50/50 with price, 50 with origin
-[19:05:47] == Banana Republic US (banana_republic)
-[19:05:47]   panel size 50 (+0 new)
-[19:09:44]   25/50 products
-[19:13:45]   50/50 products
-[19:13:47]   done: 50/50 with price, 50 with origin
-[19:13:48] == Everlane US (everlane)
-[19:13:48]   panel size 50 (+0 new)
-[19:18:27]   25/50 products
-[19:23:16]   50/50 products
-[19:23:19]   done: 50/50 with price, 0 with origin
-[19:23:19] == Athleta US (athleta)
-[19:23:19]   panel size 50 (+0 new)
-[19:27:51]   25/50 products
-[19:32:25]   50/50 products
-[19:32:27]   done: 50/50 with price, 50 with origin
-[19:32:27] == Gap US (gap)
-[19:32:27]   panel size 50 (+0 new)
-[19:36:46]   25/50 products
-[19:41:24]   50/50 products
-[19:41:26]   done: 50/50 with price, 50 with origin
-[19:41:26] == American Eagle US (american_eagle)
-[19:41:26]   panel size 50 (+0 new)
-[19:45:56]   25/50 products
-[19:50:27]   50/50 products
-[19:50:30]   done: 50/50 with price, 0 with origin
-[19:50:30] == Old Navy US (old_navy)
-[19:50:30]   panel size 50 (+0 new)
-[19:54:30]   25/50 products
-[19:58:39]   50/50 products
-[19:58:42]   done: 50/50 with price, 50 with origin
-[19:58:42] finished, 400 rows
+[19:03:31] == Burberry US (burberry)
+[19:03:31]   panel size 50 (+0 new)
+[19:08:49]   25/50 products
+[19:14:23]   50/50 products
+[19:14:26]   done: 50/50 with price, 1 with origin
+[19:14:26] == J.Crew US (jcrew)
+[19:14:26]   panel size 50 (+0 new)
+[19:19:49]   25/50 products
+[19:25:20]   50/50 products
+[19:25:22]   done: 47/50 with price, 50 with origin
+[19:25:22] == Banana Republic US (banana_republic)
+[19:25:22]   panel size 50 (+0 new)
+[19:29:08]   25/50 products
+[19:33:13]   50/50 products
+[19:33:14]   done: 50/50 with price, 50 with origin
+[19:33:14] == Everlane US (everlane)
+[19:33:15]   panel size 50 (+0 new)
+[19:37:35]   25/50 products
+[19:41:52]   50/50 products
+[19:41:55]   done: 50/50 with price, 0 with origin
+[19:41:55] == Athleta US (athleta)
+[19:41:55]   panel size 50 (+0 new)
+[19:46:27]   25/50 products
+[19:50:53]   50/50 products
+[19:50:55]   done: 50/50 with price, 50 with origin
+[19:50:56] == Gap US (gap)
+[19:50:56]   panel size 50 (+0 new)
+[19:55:00]   25/50 products
+[19:59:05]   50/50 products
+[19:59:06]   done: 50/50 with price, 50 with origin
+[19:59:06] == American Eagle US (american_eagle)
+[19:59:06]   panel size 50 (+0 new)
+[20:03:20]   25/50 products
+[20:07:38]   50/50 products
+[20:07:40]   done: 50/50 with price, 1 with origin
+[20:07:40] == Old Navy US (old_navy)
+[20:07:40]   panel size 50 (+0 new)
+[20:11:39]   25/50 products
+[20:15:40]   50/50 products
+[20:15:43]   done: 50/50 with price, 50 with origin
+[20:15:43] finished, 400 rows
