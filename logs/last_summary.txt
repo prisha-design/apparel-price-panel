@@ -1,18 +1,18 @@
-23307 priced observations, 60 days, 8 retailers
+23704 priced observations, 61 days, 8 retailers
 
-american_eagle   days= 57 products_today=  50 origin_share= 0.4% index_latest=85.8
+american_eagle   days= 58 products_today=  50 origin_share= 0.4% index_latest=93.0
                  origin mix: {'none': 50}
-athleta          days= 59 products_today=  50 origin_share=100.0% index_latest=116.9
+athleta          days= 60 products_today=  50 origin_share=100.0% index_latest=116.4
                  origin mix: {'Imported': 43}
-banana_republic  days= 59 products_today=  50 origin_share=100.0% index_latest=62.8
+banana_republic  days= 60 products_today=  50 origin_share=100.0% index_latest=98.4
                  origin mix: {'Imported': 61, 'Portugal': 3}
-burberry         days= 60 products_today=  50 origin_share= 2.1% index_latest=90.9
+burberry         days= 61 products_today=  50 origin_share= 2.1% index_latest=90.9
                  origin mix: {'none': 52, 'Italy': 1}
-everlane         days= 59 products_today=  50 origin_share= 0.0% index_latest=61.9
+everlane         days= 60 products_today=  50 origin_share= 0.0% index_latest=95.3
                  origin mix: {'none': 50}
-gap              days= 59 products_today=  50 origin_share=100.0% index_latest=108.4
+gap              days= 60 products_today=  50 origin_share=100.0% index_latest=108.4
                  origin mix: {'Imported': 60}
-jcrew            days= 59 products_today=  47 origin_share=100.0% index_latest=78.4
+jcrew            days= 60 products_today=  47 origin_share=100.0% index_latest=86.6
                  origin mix: {'Imported': 65}
-old_navy         days= 59 products_today=  50 origin_share=100.0% index_latest=60.8
+old_navy         days= 60 products_today=  50 origin_share=100.0% index_latest=62.3
                  origin mix: {'Imported': 56}
