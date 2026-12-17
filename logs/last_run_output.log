@@ -1,1 +1,41 @@
-[20:11:49] today's data already collected; skipping (set FORCE=1 to override)
+[17:08:19] == Burberry US (burberry)
+[17:08:19]   panel size 50 (+0 new)
+[17:13:42]   25/50 products
+[17:19:11]   50/50 products
+[17:19:14]   done: 50/50 with price, 1 with origin
+[17:19:14] == J.Crew US (jcrew)
+[17:19:14]   panel size 50 (+0 new)
+[17:23:43]   25/50 products
+[17:28:22]   50/50 products
+[17:28:24]   done: 48/50 with price, 50 with origin
+[17:28:24] == Banana Republic US (banana_republic)
+[17:28:24]   panel size 50 (+0 new)
+[17:31:45]   25/50 products
+[17:35:20]   50/50 products
+[17:35:23]   done: 50/50 with price, 50 with origin
+[17:35:23] == Everlane US (everlane)
+[17:35:23]   panel size 50 (+0 new)
+[17:39:17]   25/50 products
+[17:43:21]   50/50 products
+[17:43:24]   done: 50/50 with price, 0 with origin
+[17:43:24] == Athleta US (athleta)
+[17:43:24]   panel size 50 (+0 new)
+[17:47:28]   25/50 products
+[17:51:41]   50/50 products
+[17:51:43]   done: 50/50 with price, 50 with origin
+[17:51:43] == Gap US (gap)
+[17:51:43]   panel size 50 (+0 new)
+[17:55:31]   25/50 products
+[17:59:23]   50/50 products
+[17:59:26]   done: 50/50 with price, 50 with origin
+[17:59:26] == American Eagle US (american_eagle)
+[17:59:26]   panel size 50 (+0 new)
+[18:03:05]   25/50 products
+[18:07:03]   50/50 products
+[18:07:05]   done: 50/50 with price, 1 with origin
+[18:07:05] == Old Navy US (old_navy)
+[18:07:06]   panel size 50 (+0 new)
+[18:10:51]   25/50 products
+[18:14:41]   50/50 products
+[18:14:42]   done: 50/50 with price, 50 with origin
+[18:14:43] finished, 400 rows
