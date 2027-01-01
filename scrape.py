@@ -47,6 +47,10 @@ PANEL_DIR = ROOT / "panel"
 DATA_DIR = ROOT / "data"
 LOG_DIR = ROOT / "logs"
 
+# One date for the whole run, fixed at start-up (UTC). A run that starts late and
+# crosses midnight keeps every row and folder on the day it started.
+RUN_DATE = dt.datetime.now(dt.UTC).date().isoformat()
+
 UA = ("Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 "
       "(KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36")
 
@@ -221,7 +225,7 @@ def offer_fields(prod):
 
 async def scrape_product(page, ret, url, category):
     row = {k: "" for k in FIELDS}
-    row.update(date=dt.date.today().isoformat(), retailer=ret["key"],
+    row.update(date=RUN_DATE, retailer=ret["key"],
                parent=ret["parent"], segment=ret["segment"], url=url,
                category=category)
     try:
@@ -329,7 +333,7 @@ async def run_retailer(pw, ret, listing_only, headless):
     page = await ctx.new_page()
     panel = read_panel(key)
     known = {r["url"] for r in panel}
-    today = dt.date.today().isoformat()
+    today = RUN_DATE
 
     # Stage 1: listings. Top up the panel with anything new.
     added = 0
@@ -396,8 +400,8 @@ async def main():
     retailers = load_config(args.config)
     # One full run per day: a second run on the same UTC date is skipped unless FORCE=1
     if not os.environ.get("MAX_PRODUCTS") and not os.environ.get("ONLY") and not os.environ.get("FORCE"):
-        if (DATA_DIR / dt.date.today().isoformat()).exists():
-            log("today's data already collected; skipping (set FORCE=1 to override)")
+        if (DATA_DIR / RUN_DATE).exists():
+            log(f"data for {RUN_DATE} already collected; skipping (set FORCE=1 to override)")
             return
     # Optional cap for test runs: MAX_PRODUCTS=10 python scrape.py
     cap = os.environ.get("MAX_PRODUCTS")
@@ -418,7 +422,7 @@ async def main():
                 append_rows(rows)  # write per retailer so a crash keeps earlier work
             except Exception as e:  # noqa
                 log(f"  FAILED {ret['key']}: {type(e).__name__}: {e}")
-    with open(LOG_DIR / f"{dt.date.today().isoformat()}.txt", "a") as f:
+    with open(LOG_DIR / f"{RUN_DATE}.txt", "a") as f:
         f.write(f"{dt.datetime.now(dt.UTC).isoformat()} rows={len(all_rows)}\n")
     log(f"finished, {len(all_rows)} rows")
 
